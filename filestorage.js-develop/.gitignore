@@ -1,0 +1,19 @@
+# Environments
+.env
+
+# Test files
+test/data/test.txt
+artifacts.json
+
+# Dependency directories
+node_modules/
+venv/
+
+# Idea files
+.idea/
+
+# Temporary files
+.eslintcache
+.nyc_output
+coverage
+
